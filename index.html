@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BILAL TikTok Free Panel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin:0;
+            padding:0;
+            background: #121212;
+            color: #fff;
+        }
+        header {
+            background:#ff0055;
+            text-align:center;
+            padding:20px;
+            font-size:24px;
+            font-weight:bold;
+        }
+        main {
+            max-width:900px;
+            margin:auto;
+            padding:20px;
+        }
+        section {
+            background:#1f1f1f;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 0 20px rgba(255,0,85,0.2);
+        }
+        h2 {
+            color:#ff0055;
+        }
+        .service-list {
+            display:flex;
+            flex-wrap:wrap;
+            gap:15px;
+        }
+        .service-item {
+            flex:1 1 200px;
+            background:#333;
+            text-align:center;
+            padding:20px;
+            border-radius:8px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+        .service-item:hover {
+            background:#ff0055;
+        }
+        .service-item p {
+            margin:10px 0 0 0;
+        }
+        select {
+            width:100%;
+            padding:10px;
+            margin-top:10px;
+            border-radius:6px;
+            border:none;
+            background:#333;
+            color:#fff;
+        }
+        .whatsapp {
+            display:inline-block;
+            background:#25d366;
+            color:#fff;
+            padding:15px 30px;
+            border-radius:50px;
+            text-decoration:none;
+            font-size:18px;
+            transition:transform 0.3s;
+        }
+        .whatsapp:hover {
+            transform:scale(1.1);
+        }
+        .bottom-text {
+            text-align:center;
+            margin-top:20px;
+            font-size:18px;
+            color:#00cc66;
+        }
+        @media(max-width:600px){
+            .service-item {
+                flex:1 1 100%;
+            }
+            .whatsapp {
+                padding:12px 20px;
+                font-size:16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>BILAL TikTok Free Panel</header>
+    <main>
+        <!-- Running Text -->
+        <section>
+            <div style="overflow:hidden;white-space:nowrap;">
+                <p style="display:inline-block;padding-left:100%;animation:scroll 15s linear infinite;">
+                    New Orders: User123 got 500 TikTok Likes | User456 got 1000 Views | User789 got Hearts ...
+                </p>
+            </div>
+        </section>
+
+        <!-- Free TikTok Services -->
+        <section>
+            <h2>Free TikTok Services</h2>
+            <div class="service-list">
+                <div class="service-item" onclick="openLink('https://zefoy.com/')">
+                    <h3>Likes</h3>
+                    <p>Select Quantity</p>
+                    <select>
+                        <option>1</option><option>2</option><option>3</option><option>4</option>
+                        <option>5</option><option>6</option><option>7</option><option>8</option>
+                    </select>
+                </div>
+                <div class="service-item" onclick="openLink('https://zefoy.com/')">
+                    <h3>Views</h3>
+                    <p>Select Quantity</p>
+                    <select>
+                        <option>1</option><option>2</option><option>3</option><option>4</option>
+                        <option>5</option><option>6</option><option>7</option><option>8</option>
+                    </select>
+                </div>
+                <div class="service-item" onclick="openLink('https://zefoy.com/')">
+                    <h3>Hearts</h3>
+                    <p>Select Quantity</p>
+                    <select>
+                        <option>1</option><option>2</option><option>3</option><option>4</option>
+                        <option>5</option><option>6</option><option>7</option><option>8</option>
+                    </select>
+                </div>
+                <div class="service-item" onclick="openLink('https://zefoy.com/')">
+                    <h3>Saves</h3>
+                    <p>Select Quantity</p>
+                    <select>
+                        <option>1</option><option>2</option><option>3</option><option>4</option>
+                        <option>5</option><option>6</option><option>7</option><option>8</option>
+                    </select>
+                </div>
+                <div class="service-item" onclick="alert('Coming Soon')">
+                    <h3>Followers</h3>
+                    <p>Coming Soon</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- WhatsApp Contact -->
+        <section style="text-align:center;">
+            <a href="https://wa.me/03368182028" target="_blank" class="whatsapp">Chat on WhatsApp</a>
+        </section>
+
+        <!-- Bottom Section -->
+        <div class="bottom-text">
+            Only 100 Rs – Buy & add your own TikTok Followers, Likes, Views yourself
+        </div>
+    </main>
+
+    <script>
+        function openLink(url){
+            window.open(url, "_blank");
+        }
+        // Running text animation
+        const style = document.createElement('style');
+        style.innerHTML = `
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }`;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
